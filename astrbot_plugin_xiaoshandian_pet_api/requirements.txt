@@ -1,0 +1,1 @@
+# 仅用 AstrBot 自带的 aiohttp，无需额外依赖

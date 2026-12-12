@@ -1,0 +1,57 @@
+{
+  "http_port": {
+    "type": "int",
+    "description": "HTTP 服务端口",
+    "default": 8099
+  },
+  "http_host": {
+    "type": "string",
+    "description": "监听地址",
+    "default": "0.0.0.0"
+  },
+  "pet_cooldown_seconds": {
+    "type": "int",
+    "description": "摸头冷却秒数",
+    "default": 5
+  },
+  "idle_minutes": {
+    "type": "int",
+    "description": "多少分钟没消息切 idle",
+    "default": 15
+  },
+  "sleepy_start_hour": {
+    "type": "int",
+    "description": "几点开始犯困",
+    "default": 0
+  },
+  "sleepy_end_hour": {
+    "type": "int",
+    "description": "几点醒来",
+    "default": 7
+  },
+  "bubble_max_chars": {
+    "type": "int",
+    "description": "气泡文字最大长度",
+    "default": 40
+  },
+  "battery_cache_seconds": {
+    "type": "int",
+    "description": "电量/温度缓存秒数",
+    "default": 300
+  },
+  "ssh_key_path": {
+    "type": "string",
+    "description": "SSH 私钥路径（proot 内）",
+    "default": "/opt/AstrBot/data/plugin_data/astrbot_plugin_xiaoshandian_device/id_ed25519"
+  },
+  "ssh_user": {
+    "type": "string",
+    "description": "SSH 用户名",
+    "default": "u0_a110"
+  },
+  "ssh_port": {
+    "type": "int",
+    "description": "SSH 端口",
+    "default": 8022
+  }
+}

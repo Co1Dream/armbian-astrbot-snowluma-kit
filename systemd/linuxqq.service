@@ -1,0 +1,14 @@
+[Unit]
+Description=LinuxQQ Clean (Xvfb :99 for SnowLuma)
+After=network-online.target snowluma.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+Environment=DISPLAY=:99
+ExecStart=/usr/bin/xvfb-run -n 99 -s "-screen 0 1280x1024x24 -nolisten tcp" /opt/QQ/qq --no-sandbox
+Restart=always
+RestartSec=8
+
+[Install]
+WantedBy=multi-user.target

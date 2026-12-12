@@ -1,0 +1,10 @@
+name: astrbot_plugin_xiaoshandian_pet_api
+display_name: 小闪电桌宠状态接口
+desc: 极轻量 JSON 状态接口，供 Windows Live2D 桌宠实时联动；旁路监听 QQ 回复更新情绪与气泡，支持摸头互动。
+version: v0.1.0
+author: 大肥鱼
+category: utility
+astrbot_version: ">=4.24"
+support_platforms:
+  - aiocqhttp
+short_desc: 让桌面桌宠看到小闪电的状态。

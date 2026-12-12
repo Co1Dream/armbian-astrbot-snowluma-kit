@@ -1,0 +1,16 @@
+[Unit]
+Description=AstrBot AI Companion
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/AstrBot
+ExecStart=/opt/AstrBot/.venv/bin/python main.py
+Restart=always
+RestartSec=5
+StandardOutput=append:/tmp/astrbot.log
+StandardError=append:/tmp/astrbot.log
+
+[Install]
+WantedBy=multi-user.target

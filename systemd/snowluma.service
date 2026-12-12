@@ -1,0 +1,16 @@
+[Unit]
+Description=SnowLuma QQ Protocol (ARM64)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/SnowLuma
+ExecStart=/opt/SnowLuma/node /opt/SnowLuma/index.mjs
+Restart=always
+RestartSec=5
+StandardOutput=append:/tmp/snowluma.log
+StandardError=append:/tmp/snowluma.log
+
+[Install]
+WantedBy=multi-user.target
